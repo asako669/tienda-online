@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script src="https://sdk.mercadopago.com/js/v2"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Merequetengue de Colores Fríos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>La mejor tienda de ropa de Aguilares
+            </h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Catálogo</a></li>
+                <li><a href="#">Nosotros</a></li>
+                <li><a href="#">Contacto</a></li>
+                <li><a href="#" class="btn-cart">🛒 Carrito (0)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Explora la Esencia de la Creatividad y lo estetico </h2>
+                <p>Descubre productos únicos inspirados en la calma y la profundidad de los azules, verdes y violetas.</p>
+                <a href="#" class="btn-primary">Ver Productos</a>
+            </div>
+        </section>
+
+        <section class="products-grid">
+            <h2>Nuestros Favoritos de Temporada</h2>
+            <div class="grid-container">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x200/5F9EA0/FFFFFF?text=Product+1" alt="Producto 1">
+                    <h3>Jarrón Turquesa</h3>
+                    <p class="price">$25.99</p>
+                    <button class="btn-secondary">Añadir al Carrito</button>
+                </div>
+                <div class="product-card">
+                    <img src="D:\Trabajos de programacion\imagenes\buzo.jpg" alt="Producto 2">
+                    <h3>Buzos Semi liso asiatico</h3>
+                    <p class="price">$15.50</p>
+                    <button class="btn-secondary">Añadir al Carrito</button>
+                </div>
+                <div class="product-card">
+                    <img src="D:\Trabajos de programacion\imagenes\traje.jpg" alt="Producto 3">
+                    <h3>Traje de gala</h3>
+                    <p class="price">$59.00</p>
+                    <button class="btn-secondary">Añadir al Carrito</button>
+                </div>
+                <div class="product-card">
+                    <img src="D:\Trabajos de programacion\imagenes\945f19dc238df6d66a50b82329f7300c.jpg" alt="Producto 4">
+                    <h3>Conujunto urbano</h3>
+                    <p class="price">$12.75</p>
+                    <button class="btn-secondary">Añadir al Carrito</button>
+                </div>
+            </div>
+            <div id="wallet_container">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 El Merequetengue de Colores Fríos. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/kapos2011/">Facebook</a>
+                <a href="https://www.instagram.com/jesusberdia/">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+<div id="modalCarrito" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2>Tu Carrito de Colores Fríos</h2>
+        <ul id="lista-carrito">
+            </ul>
+        <p>Total: <span id="total-precio">$0</span></p>
+        <button id="btn-pagar" class="btn-primary">Finalizar Compra (QR/Tarjeta)</button>
+    </div>
+</div>
+
+  
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
